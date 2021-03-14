@@ -1,4 +1,4 @@
-<p align="center"><img src="./images/infnet_logo.jpg" /></p>
+<p align="center"><img src="./images/infnet.png" /></p>
 
 ---
 
